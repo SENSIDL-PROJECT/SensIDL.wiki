@@ -2,8 +2,9 @@
 
 The following figure provides an overview on the SensIDL artifacts and their relations. The elements are described in the following.
 
-
-<embed src="http://sensidl-project.github.io/SensIDL/images/SensIDL_Kurzfassung.pdf" width="800px" height="600px">
+<p align="center">
+  <embed src="http://sensidl-project.github.io/SensIDL/images/SensIDL_Kurzfassung.pdf" width="800px" height="600px">
+</p>
 
 
 * <strong>SensIDL Toolchain</strong>  
