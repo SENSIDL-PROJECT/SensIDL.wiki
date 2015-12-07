@@ -3,9 +3,8 @@
 The following figure provides an overview on the SensIDL artifacts and their relations. The elements are described in the following.
 
 <p align="center">
-  <embed src="http://sensidl-project.github.io/SensIDL/images/SensIDL_Kurzfassung.pdf" width="800px" height="600px">
+  <img src="http://sensidl-project.github.io/SensIDL/images/SensIDL_Kurzfassung.pdf" width="800px" height="600px">
 </p>
-
 
 * <strong>SensIDL Toolchain</strong>  
 The SensIDL toolchain consist of a metamodel for the description language, a textual editor allowing user-friendly sensor description specifications, and code generators for different target programming languages.
