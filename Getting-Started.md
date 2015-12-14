@@ -3,4 +3,6 @@ The general usage of SensIDL to define a simple data structure and generate exec
 Alternatively the following sections will describe the general usage of sensidl.
 
 Specific SensIDL-files can be created in existing Java-projects. It can be done by creating a new file.  
-[[images/CreateSensIDLFile.png]]
+<p align="center">
+  <img src="images/CreateSensIDLFile.png"/>
+</p>
