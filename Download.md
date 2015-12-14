@@ -1,10 +1,18 @@
-#Update Site
+# Download Location
 
-The SensIDL Toolchain can be downloaded at the following <a href="https://sdqweb.ipd.kit.edu/eclipse/sensidl/nightly/"> Eclipse Update Site.</a> Requirements for using SensIDL are <a href="https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars1"> Eclipse Mars 4.5 with Eclipse Modelling Tools package</a> and <a href="https://www.java.com/de/download/"> Java 8</a>.
+The precompiled development snapshot of the SensIDL Toolchain is provided via the <a href="https://sdqweb.ipd.kit.edu/eclipse/sensidl/nightly/">SensIDL Eclipse Update Site</a>. 
 
-* In Eclipse workbench, please go to  <strong>Help  </strong> and choose <strong> Install New Software</strong>. 
-* With <strong>Add...</strong> button, please give the link of the update site given above.  After that you can choose from  <strong>Work With</strong> dropdown list  <strong>SensIDL</strong>.
-* Please choose every available <strong>Feature</strong> from the list, if there are more.
-* Finally, please follow the instructions given by Eclipse to complete the installation.
-* Now you are ready to use SensIDL Toolchain. For further informations, you can follow our <a href="https://github.com/SENSIDL-PROJECT/SensIDL/wiki/Documentation"> Documentation</a> page.
+## Requirements
+* <a href="https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars1">Eclipse 4.5 (Mars SR1) with Eclipse Modelling Tools package</a> 
+* <a href="https://www.java.com/de/download/">Java 8</a>.
 
+## Installation Instructions
+* Open the Eclipse workbench
+* Select <strong>Help</strong> 
+* Select <strong>Install New Software</strong>
+* Enter <emph>https://sdqweb.ipd.kit.edu/eclipse/sensidl/nightly/</emph> at <strong>Add...</strong>
+* Select <strong>SensIDL</strong> from the <strong>Work With</strong> list
+* Select all <strong>Feature</strong>
+* Follow the instructions given by Eclipse to complete the installation
+
+Now you are ready to use the SensIDL Toolchain. Further information on the SensIDL Toolchain and its usage is available at the <a href="https://github.com/SENSIDL-PROJECT/SensIDL/wiki/Documentation">Documentation</a> page.
