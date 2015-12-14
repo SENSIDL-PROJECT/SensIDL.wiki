@@ -1,5 +1,5 @@
 ### [[Home]]
 ### [[Download]]
 ### Documentation
-* [[Getting Started]]
 * [[Overview]]
+* [[Getting Started]]
