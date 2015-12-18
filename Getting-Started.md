@@ -1,7 +1,7 @@
 # Getting Started
 The general usage of SensIDL to define a simple data structure and generate executable code from it are demonstrated. Please refer to the following screencast as a starting point:
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/bnnUxyKRDR4/0.jpg)](http://www.youtube.com/watch?v=bnnUxyKRDR4 "Video Title")
 
- <iframe width="560" height="315" src="https://www.youtube.com/embed/bnnUxyKRDR4" frameborder="0" allowfullscreen></iframe>
  This screencast video demonstrates the general usage of SensIDL to define a simple data structure and generate executable code from it. The video can also be found on youtube:  <a href="https://www.youtube.com/watch?v=bnnUxyKRDR4&feature=youtu.be">Youtube link</a>
 
 
