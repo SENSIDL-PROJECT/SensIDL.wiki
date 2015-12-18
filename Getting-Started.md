@@ -1,8 +1,9 @@
 # Getting Started
-The general usage of SensIDL to define a simple data structure and generate executable code from it are demonstrated. Please refer to the following screencast as a starting point:
+The general usage of SensIDL to define a simple data structure and generate executable code from it are demonstrated. Please refer to the following screencast as a starting point.  This screencast video demonstrates the general usage of SensIDL to define a simple data structure and generate executable code from it. The video can also be found on youtube:  <a href="https://www.youtube.com/watch?v=bnnUxyKRDR4&feature=youtu.be">Youtube link</a>
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/bnnUxyKRDR4/0.jpg)](http://www.youtube.com/watch?v=bnnUxyKRDR4 "Video Title")
 
- This screencast video demonstrates the general usage of SensIDL to define a simple data structure and generate executable code from it. The video can also be found on youtube:  <a href="https://www.youtube.com/watch?v=bnnUxyKRDR4&feature=youtu.be">Youtube link</a>
+
 
 
 Alternatively the following sections will describe the general usage of sensidl.
