@@ -1,5 +1,10 @@
 # Getting Started
-The general usage of SensIDL to define a simple data structure and generate executable code from it are demonstrated. Please refer to the following screencast as a starting point: <a href="https://www.youtube.com/watch?v=bnnUxyKRDR4&feature=youtu.be">Youtube link</a>
+The general usage of SensIDL to define a simple data structure and generate executable code from it are demonstrated. Please refer to the following screencast as a starting point:
+
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/bnnUxyKRDR4" frameborder="0" allowfullscreen></iframe>
+ This screencast video demonstrates the general usage of SensIDL to define a simple data structure and generate executable code from it. The video can also be found on youtube:  <a href="https://www.youtube.com/watch?v=bnnUxyKRDR4&feature=youtu.be">Youtube link</a>
+
+
 Alternatively the following sections will describe the general usage of sensidl.
 
 Specific SensIDL-files can be created in existing Java-projects. It can be done by creating a new file. Now the file-name have to be set and concatenate with the file-extension <strong>.sidl</strong>. After this is done eclipse will ask if the user want to add the xtext nature. This can be confirmed. 
