@@ -1,3 +1,3 @@
 # eMeter
 
-This <a href="https://github.com/SENSIDL-PROJECT/SensIDL/tree/master/code/examples/de.fzi.sensidl.example.eddystone">example</a> describes the eMeter-sensor.
+This <a href="https://github.com/SENSIDL-PROJECT/SensIDL/tree/master/code/examples/de.fzi.sensidl.example.emeter">example</a> describes the eMeter-sensor.
