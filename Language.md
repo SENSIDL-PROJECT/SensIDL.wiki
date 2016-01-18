@@ -1,3 +1,3 @@
 # Language
 
-TODO: various model-elements need to be explained.
+Various language elements are going to be explained in this section.
