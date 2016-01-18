@@ -3,6 +3,7 @@
 ### [[Documentation]]
 * [[Overview]]
 * [[Getting Started]]
+* [[Language]]
 
 ### [[Examples]]
 * [[Eddystone]]
