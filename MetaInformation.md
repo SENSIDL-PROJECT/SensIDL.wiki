@@ -7,7 +7,7 @@ The starting point of SensIDL is the SensorInterface-element. In the SensorInter
 
   1. **Endianness**: As generally known there exist two kinds of endianness: Big endian and little endian.
 
-  1. **Alignment**: The alignment is represented by a simple integer value which indicates the n bit alignment.
+  1. **Alignment**: The alignment is represented by a simple integer value which indicates the _n_ bit alignment.
 
 
  
