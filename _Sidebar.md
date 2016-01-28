@@ -4,6 +4,8 @@
 * [[Overview]]
 * [[Getting Started]]
 * [[Language]]
+ * [[MetaInformation]]
+ * [[SensorDataDescription]] 
 
 ### [[Examples]]
 * [[Eddystone]]
