@@ -4,7 +4,6 @@
 * [[Overview]]
 * [[Getting Started]]
 * [[Language]]
-**[[EncodingSettings]]
 
 ### [[Examples]]
 * [[Eddystone]]
