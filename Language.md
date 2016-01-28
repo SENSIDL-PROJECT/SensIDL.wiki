@@ -1,3 +1,3 @@
 # Language
 
-This Section will explain the main language elements of SensIDL.
+This section explains the main language elements of SensIDL.
