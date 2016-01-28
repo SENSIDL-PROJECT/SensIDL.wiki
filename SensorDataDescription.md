@@ -18,7 +18,7 @@ The NonMeasurementData-element can be used to specify data like variables or con
 DataAdjustment is a abstract element which serves as central element for concrete adjustement elements like the DataConversion.
 
 ### DataConversion
-DataConversion represents a concrete DataAdjustment and and can additionally subdivided into the two conversions:
+DataConversion represents a concrete DataAdjustment and can additionally subdivided into the two conversions:
 * **LinearDataConversion**: Represents a linear mapping. The element contains the attributes _scalingFactor_ and _offset_ which are necessary for the linear mapping.
 
 * **LinearDataConversionWithInterval**:  The LinearDataConversionWithInterval-element represents also a linear mapping. The difference to the LinearDataConversion-element is the specification of two intervals. The user specifies an interval which is mapped to a further one.  
