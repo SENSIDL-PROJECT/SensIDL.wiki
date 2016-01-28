@@ -1,8 +1,13 @@
 # MetaInformation
 
-The starting point of SensIDL is the SensorInterface-element. The SensorInterface consists of EncodingSettings and SensorDataDescription.
+The starting point of SensIDL is the SensorInterface-element. In the SensorInterface the user has to specifiy on the one hand metainformations which are represented as EncodingSettings. On the other hand the data structure has to be created which describes data of a certain domain like sensor-data for instance (see more at [[SensorDataDescription]]). 
 
-* EncodingSettings: The settings allows the user to specify various options like the coding
+* **EncodingSettings**: The settings allows the user to specify various options:
+  1. **Coding**: At this stage the user has the choice to choose between binary or json coding.
 
-* SensorDataDescription: This element is used as the main entry for describing several data with SensIDL (see more at ).
+  1. **Endianness**: As generally known there exist two kinds of endianness: Big endian and little endian.
+
+  1. **Alignment**: The alignment is represented by a simple Integer value which indicates the n bit alignment.
+
+
  
