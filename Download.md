@@ -10,8 +10,8 @@ The precompiled development snapshot of the SensIDL Toolchain is provided via th
 * Open the Eclipse workbench
 * Select <strong>Help</strong> 
 * Select <strong>Install New Software</strong>
-** For latest release:  Enter <emph>https://sdqweb.ipd.kit.edu/eclipse/sensidl/releases/latest/</emph> at <strong>Add...</strong>
-** For the nightly version: Enter <emph>https://sdqweb.ipd.kit.edu/eclipse/sensidl/nightly/</emph> at <strong>Add...</strong>
+1. For the latest release:  Enter <emph>https://sdqweb.ipd.kit.edu/eclipse/sensidl/releases/latest/</emph> at <strong>Add...</strong>
+1. For the nightly version: Enter <emph>https://sdqweb.ipd.kit.edu/eclipse/sensidl/nightly/</emph> at <strong>Add...</strong>
 * Select <strong>SensIDL</strong> from the <strong>Work With</strong> list
 * Select all <strong>Feature</strong>
 * Follow the instructions given by Eclipse to complete the installation
