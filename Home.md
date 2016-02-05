@@ -1,5 +1,5 @@
 #SensIDL
-The SensIDL (Sensor Interface Description Language) development framework targets sensor developers as well as developers of IT-systems connected to these sensors and processing the collected data. It is an open source development framework based on a model-driven software development (MDSD) approach supporting the sensor developers in specifying and implementing the communication interfaces.
+The  SensIDL/README.md  SensIDL (Sensor Interface Description Language) development framework targets sensor developers as well as developers of IT-systems connected to these sensors and processing the collected data. It is an open source development framework based on a model-driven software development (MDSD) approach supporting the sensor developers in specifying and implementing the communication interfaces.
 
 <p align="center">
   <img src="http://sensidl-project.github.io/SensIDL/images/overview.png"/>
