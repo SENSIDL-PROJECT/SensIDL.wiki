@@ -14,6 +14,12 @@ The main use of MeasurementData is to represent data which was primarily measure
 ### NonMeasurementData
 The NonMeasurementData element can be used to specify variable or constant data, that are not collected by the sensors, but are a part of the data structure that is to be transmitted. For example a sensor which measures a couple of things can be identified by an ID. Another example is the need of a counter which can be used by a sensor to calculate e.g. the throughput rate of packets. There is the possibility to specify NonMeasurementData as constant data (e.g. identifier) or as variable data (e.g. counter). Both can optionally be initialized with values. The <a href="https://github.com/SENSIDL-PROJECT/SensIDL/tree/master/code/examples/de.fzi.sensidl.example.emeter">eMeter example</a> can help to get a better understanding.   
 
+### List
+Lists differ from MeasurementData and NonMeasurementData because there will not only the getter and setter method be generated but also an add method and a get method which returns only on element form the list as well. Lists are declared by the Keyword `as list of`.
+
+### Method
+Methods can also be declared to generate empty methods stubs. The methods can have parameters and a return type which is either a data type form the sensidl type system or a dataSet declared by the user. Furthermore methods can have different visibilities
+
 ## DataAdjustment
 DataAdjustment is an abstract element which serves as central element for concrete adjustment elements like the DataConversion.
 
