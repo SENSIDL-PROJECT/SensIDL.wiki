@@ -20,6 +20,9 @@ Lists differ from MeasurementData and NonMeasurementData because there will not 
 ### Method
 Methods can also be declared to generate empty methods stubs. The methods can have parameters and a return type which is either a data type form the sensidl type system or a dataSet declared by the user. Furthermore methods can have different visibilities
 
+### MethodParameter
+The MethodParamater is primarly used by the Method-element to identify the input-parameters. The MethodParamater is simular to paramaters which are used in general purpose languages and consist of a name and a corresponding data type.
+
 ## DataAdjustment
 DataAdjustment is an abstract element which serves as central element for concrete adjustment elements like the DataConversion.
 
