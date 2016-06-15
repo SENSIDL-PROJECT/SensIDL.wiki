@@ -28,3 +28,9 @@ DataConversion represents a concrete DataAdjustment and can additionally subdivi
 * **LinearDataConversion**: Represents a linear mapping. The element contains the attributes _scalingFactor_ and _offset_ which are necessary for the linear mapping.
 
 * **LinearDataConversionWithInterval**:  The LinearDataConversionWithInterval element represents also a linear mapping. The difference to the LinearDataConversion element is the specification of two intervals. The user specifies an interval which is mapped to the other one.  
+
+### DataRange
+DataRange is a subtype of DataAdjustments and is primarly used to check if measured data is in between a specified MIN- and MAX-range.
+
+### Interval
+The Interval-element specify a lower and upper bound which can be considered as a range. For instance the DataRange-element uses the Interval-element to specify its MIN- and MAX-range. 
