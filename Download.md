@@ -5,6 +5,7 @@ The precompiled development snapshot of the SensIDL Toolchain is provided via th
 ## Requirements
 * <a href="https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/mars1">Eclipse 4.5 (Mars SR1) with Eclipse Modelling Tools package</a> 
 * <a href="https://www.java.com/de/download/">Java 8</a>.
+* <a href="https://www.eclipse.org/vorto/downloads/index.html">Eclipse Vorto</a> (if you want to use the SensIDL Vorto Generator, see <a href="https://github.com/SENSIDL-PROJECT/SensIDL/issues/90">#90</a> for further information)
 
 ## Installation Instructions
 * Open the Eclipse workbench
