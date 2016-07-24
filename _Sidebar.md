@@ -13,7 +13,8 @@
 * [[Eddystone]]
 * [[eMeter]]
  * [SensIDL](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/eMeter-SensIDL)
- * [[Vorto]] 
+ * [Vorto](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/eMeter-Vorto)
+ * [[eMeter Vorto|Vorto]]
 * [[Umgebungskachel]]
  * [[SensIDL]] 
  * [[Vorto]] 
