@@ -14,7 +14,6 @@
 * [[eMeter]]
  * [SensIDL](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/eMeter-SensIDL)
  * [Vorto](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/eMeter-Vorto)
- * [[eMeter Vorto|Vorto]]
 * [[Umgebungskachel]]
- * [[SensIDL]] 
- * [[Vorto]] 
+ * [SensIDL](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/Umgebungskachel-SensIDL)
+ * [Vorto](https://github.com/SENSIDL-PROJECT/SensIDL/wiki/Umgebungskachel-Vorto)
