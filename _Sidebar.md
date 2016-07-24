@@ -12,7 +12,7 @@
 ### [[Examples]]
 * [[Eddystone]]
 * [[eMeter]]
- * [[SensIDL||eMeter SensIDL]] 
+ * [[SensIDL||https://github.com/SENSIDL-PROJECT/SensIDL/wiki/eMeter-SensIDL]] 
  * [[Vorto]] 
 * [[Umgebungskachel]]
  * [[SensIDL]] 
