@@ -27,7 +27,5 @@ This <a href="https://github.com/SENSIDL-PROJECT/SensIDL/tree/master/code/exampl
 
 | SensIDL        | Vorto         |
 | :------------- | :------------- |
-| UINT8  | byte |  
-| INT16 | short |  
-| FLOAT | float |  
-| dataSet Info | entity Info |  
+| DOUBLE  | double |  
+| STRING | string |  
