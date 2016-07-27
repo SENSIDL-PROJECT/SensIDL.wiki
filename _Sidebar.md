@@ -5,8 +5,8 @@
 * [[Getting Started]]
 * [[Language]]
  * [[MetaInformation]]
+ * [[MetaModel]]
  * [[SensorDataDescription]] 
- * [[Model]] 
 * [[Vorto]] 
 
 ### [[Examples]]
