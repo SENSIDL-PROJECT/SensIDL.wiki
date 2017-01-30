@@ -2,6 +2,8 @@
 
 This <a href="https://github.com/SENSIDL-PROJECT/SensIDL/tree/master/code/examples/de.fzi.sensidl.example.emeter.vorto">example</a> is an implementation of the eMeter example as Vorto Information Model.
 
+<b>Please note:</b> After importing this example in your eclipse workspace creating a "mappings" folder in the root directory of the project is necessary for Vorto to generate any code.
+
 ## Component mappings
 
 | SensIDL        | Vorto         |
