@@ -1,6 +1,6 @@
 # MetaModel
 
-[[/images/CreateSensIDLFile.PNG]]
+[[/images/SensIDLMM.PNG]]
 
 <!---![](https://cloud.githubusercontent.com/assets/15524932/17083347/2288e272-519e-11e6-918e-37cb1f9a6140.jpg)--->
 
