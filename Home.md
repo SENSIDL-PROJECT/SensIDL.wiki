@@ -14,14 +14,7 @@ The communication framework provides basic communication functionalities like ma
 The SensIDL code generators take the interface description based on the SensIDL language as input to automatically generate a sensor- or rather interface-specific API on top of the generic communication framework. Providing a very specific and type safe API reduces the risk of implementation errors resulting in different data interpretations or parsing. Since the generators can be used to generate the sensor-side code as well as the client-side code, the SensIDL does not only ease the sensor implementation but also the implementation of client code to access the sensor data.
 ### 4. Reference Demonstrator  
 The SensIDL reference demonstrator is not only a demonstrator of project results. It rather is the basis to derive the code generators using a manual implementation of the demonstrator showcase. For this reason, it is a showcase representative for Smart Home applications as well as industrial production scenarios. 
-### 5. Integrated Toolchain  
-<img title="Built on eclipse"alt="Eclipse logo" src="http://sensidl-project.github.io/SensIDL/images/eclipse_builton.png"align="right">
-            Although the SensIDL framework consists of several building blocks,
-            we aim on providing an smoothly integrateted tool. We selected the <a
-              href="http://www.eclipse.org">ecplise plattform</a> as a basis for
-            implementing and integrating the SensIDL tool chain. With the <a href="http://www.eclipse.org/modeling/emf/">ecplise
-              modeling framework (EMF)</a> and <a href="https://eclipse.org/Xtext/">XText</a>,
-            the <a href="https://eclipse.org/modeling/">eclipse modeling
-              project</a> provides extensive support for the implementation of
-            DSLs and corresponding editors. Furthermore, <a href="https://eclipse.org/Xtend">Xtend
-              </a>is a powerful basis to implement code generators.
+### 5. Integrated Toolchain
+![Built on eclipse](http://sensidl-project.github.io/SensIDL/images/eclipse_builton.png)
+
+Although the SensIDL framework consists of several building blocks, we aim on providing an smoothly integrateted tool. We selected the [ecplise plattform](http://www.eclipse.org) as a basis for implementing and integrating the SensIDL tool chain. With the [ecplise modeling framework (EMF)](http://www.eclipse.org/modeling/emf/) and [XText](https://eclipse.org/Xtext/), the [eclipse modeling project](https://eclipse.org/modeling/)"> provides extensive support for the implementation of DSLs and corresponding editors. Furthermore, [Xtend](https://eclipse.org/Xtend) is a powerful basis to implement code generators.
